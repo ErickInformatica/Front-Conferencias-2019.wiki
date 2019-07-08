@@ -1,5 +1,5 @@
 # URL para AWS
 `https://818175584281.signin.aws.amazon.com/console`
 
-User: Expokina1 Pass: expo123
-User: Expokinal2 Pass: expo123
+* User: Expokina1 Pass: expo123
+* User: Expokinal2 Pass: expo123
