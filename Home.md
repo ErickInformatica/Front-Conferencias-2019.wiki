@@ -3,3 +3,6 @@
 
 * User: Expokina1 Pass: expo123
 * User: Expokinal2 Pass: expo123
+
+# LINK BACKEND
+`https://github.com/ErickInformatica/expokinal-conf-2019`
