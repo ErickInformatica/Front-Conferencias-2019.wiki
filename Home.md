@@ -6,3 +6,6 @@
 
 # LINK BACKEND
 `https://github.com/ErickInformatica/expokinal-conf-2019`
+
+# LINK SLIDER HISTORIA EXPO
+`https://codepen.io/decibeldesign/pen/ePWvKG`
